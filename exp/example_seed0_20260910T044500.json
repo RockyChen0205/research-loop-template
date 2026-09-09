@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "_comment": "产物格式示例。真实实验请照这个结构落盘，路径含臂名+种子+时间戳防覆盖。",
+  "identity": {
+    "base_model": "<全名+版本，例 Qwen2.5-VL-7B-Instruct>",
+    "weights": "<来源/commit>",
+    "benchmark": "<全名+划分>",
+    "n": 300,
+    "metric": "accuracy",
+    "chance": 0.25
+  },
+  "mdd": 0.0721,
+  "arms": {
+    "baseline": {"acc": 0.5500, "n": 300},
+    "ours": {"acc": 0.5620, "n": 300}
+  },
+  "paired": {
+    "delta": 0.0120,
+    "ci95": [-0.0180, 0.0420],
+    "p": 0.43,
+    "discordance": 0.30,
+    "seeds": 1
+  },
+  "unparsable": {"baseline": 0, "ours": 0},
+  "verdict": "不可声称：delta 0.0120 < MDD 0.0721，且 CI 含零。此差值不得解读。",
+  "evidence": {
+    "cmd": "<实际命令>",
+    "exit": 0,
+    "time": "2026-09-10T04:45:00"
+  }
+}
