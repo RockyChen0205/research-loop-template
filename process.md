@@ -28,6 +28,9 @@
 
 **Stage**：`EXPLORE`
 
+**Advances**：<C1 / C2 / C3 / DEFECT / TOOLING 之一，或 NONE。
+NONE 表示这条无论结果如何都不改变方法设计或论文主张，那就不该做它。>
+
 **Motivation**：<为什么做这条。必须指向 PROJECT.md 里的某个缺陷或某个 contribution。
 若答不上"这条推进了什么"，就不该做这条。>
 
@@ -43,7 +46,7 @@ artifact: exp/<file>.json
 time   : <时间戳>
 ```
 
-**Gates**：<本条触发/通过了哪些闸门。例：G1 已算 MDD=0.041；G4 内容对照未做，故状态仍为未确立。>
+**Gates**：<本条触发/通过了哪些卡点。例：G1 已算 MDD=0.041；G4 内容对照未做，故状态仍为未确立。>
 
 **Analysis**：<这个结果意味着什么，下一条该做什么。
 若结果与既有结论矛盾，明说矛盾，不许用"协议不同"打发。>
@@ -59,6 +62,8 @@ time   : <时间戳>
 ### Action N · <标题>
 
 **Stage**：
+
+**Advances**：
 
 **Motivation**：
 

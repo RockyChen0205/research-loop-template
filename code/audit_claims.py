@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """数字溯源审计。registry/claims.md 里每个数字都必须能在产物里找到。
 
-这个脚本的作用不是"提醒你别编数字"，而是**让编造过不了检查**。
+这个脚本的作用是**让编造过不了检查**。在 prompt 里写"不要编造数字"没有约束力。
 凭印象写的数字会在这里失败，而不是在审稿人那里失败。
 
     python3 code/audit_claims.py
@@ -109,7 +109,7 @@ def main():
                         except (TypeError, ValueError):
                             warns.append("{}: 产物值 {!r} 非数值".format(rid, val))
 
-        # 可声称的额外闸门 (G4)
+        # 可声称的额外卡点 (G4)
         if status == "可声称":
             if r["mdd"] not in ("是", "yes", "Y", "✓"):
                 errors.append("{} (L{}): 状态=可声称 但 MDD? 列不是'是' (G1/G4)".format(rid, r["lineno"]))

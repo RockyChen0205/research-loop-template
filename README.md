@@ -39,11 +39,12 @@ python3 code/audit_claims.py && python3 code/check_writing_rules.py
 | `process.md` | **只追加**的动作日志。每条 Action 带执行凭证 |
 | `Q&A.md` | 监督者指令通道。Q 是指令不是参考 |
 | `docs/loop.md` | 方法论：六个阶段、怎么找 idea、反模式清单 |
-| `docs/gates.md` | 九道闸门。不通过不许往下走 |
+| `docs/gates.md` | 九道卡点。不通过不许往下走 |
 | `docs/reviewer.md` | 审稿人自审清单（七组质疑） |
+| `lessons/LESSONS.md` | 执行者错题本。一行索引 + 细节另存，每次被纠正后追加 |
 | `registry/claims.md` | 主张台账。未确立 / 可声称 / 已推翻 |
 | `registry/competitors.md` | 竞品登记。**这些作者就是你的审稿人** |
-| `code/*.py` | 闸门的可执行部分（stdlib only，Python 3.9+） |
+| `code/*.py` | 卡点的可执行部分（stdlib only，Python 3.9+） |
 | `exp/*.json` | 实验产物。所有数字的唯一来源 |
 | `paper/spine.tpl.md` | 正文模板，数字用占位符，从产物渲染 |
 
@@ -62,9 +63,9 @@ EXPLORE → FREEZE → BUILD → PROVE → HARDEN → WRITE
 
 ---
 
-## 九道闸门
+## 九道卡点
 
-| | 闸门 | 一句话 |
+| | 卡点 | 一句话 |
 | --- | --- | --- |
 | G1 | 测量门槛 | 先算 MDD，小于它的差值不许解读 |
 | G2 | Baseline 复现 | 跑自己方法前先把竞品跑通到容差内 |

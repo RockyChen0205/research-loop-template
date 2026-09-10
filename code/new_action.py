@@ -21,6 +21,9 @@ TPL = """
 
 **Stage**：`{stage}`
 
+**Advances**：<C1 / C2 / C3 / DEFECT / TOOLING 之一，或 NONE。
+写 NONE 表示这条无论结果如何都不改变方法设计或论文主张——那就不该做它。>
+
 **Motivation**：<指向 PROJECT.md 的哪个缺陷或哪个 contribution。答不上就不该做这条。>
 
 **Solution**：<命令、配置、参数，写到能被照着重跑。>
@@ -35,7 +38,7 @@ artifact:
 time   : {stamp}
 ```
 
-**Gates**：<本条触发/通过了哪些闸门。>
+**Gates**：<本条触发/通过了哪些卡点。>
 
 **Analysis**：<意味着什么，下一条做什么。与既有结论矛盾就明说矛盾。>
 
@@ -86,6 +89,7 @@ def main():
         print("   2. 哪些无论结果如何都不改变方法设计？（停掉，列清单）")
         print("   3. 当前阶段还对吗？")
         print("   第 1 题答不上就是漂移，去 Q&A 报告，不要自己硬闯。")
+        print("   `python3 code/check_drift.py` 会按 Advances 字段先帮你数一遍。")
     return 0
 
 
