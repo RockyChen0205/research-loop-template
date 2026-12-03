@@ -53,6 +53,7 @@
     ├── research/      # 双层循环引擎：真系统优先、Build the Lever、Arena、Attack the Premise、Park & Pivot
     ├── verify/        # 验证期循环：因果对照、Explain the Number、严格 Keep-or-Revert、工程避坑
     ├── distill/       # 奥卡姆做减法、同行尖锐压力测试、论文叙事与引用核验
+    ├── research-release-blog/ # 中后期发布博客：直读 exp/ 生成带定制矢量图的离线 HTML，厘清 Claims/实验并前置论文骨架
     ├── reframe/       # 跨领域重构问题：借 2–3 个相邻领域概念破局，并指明类比失效边界
     ├── ketchup/       # 合作者回来一屏同步：大白话进展 + 所有待拍板项（选项/证据/风险/推荐）
     └── handoff/       # 换会话交接（同步 Cycle #N、Frontier/Parked 与事实/猜想边界）
